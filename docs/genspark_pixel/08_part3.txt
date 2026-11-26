@@ -1,0 +1,48 @@
+# 대화 8 — 3부 「초파리의 세 전선」 그림 7장
+
+[젠스파크에 붙이는 순서]
+1. refs 폴더의 캐릭터 기본 그림(ref_*.png)을 먼저 올린다.
+2. 1·2부에서 받은 cover_index.png와 scene_claude.png를 "그림체 참고"로 함께 올린다(riemann_hypothesis_lab/assets/img).
+3. 비율이 다른 그림은 대화를 나눈다: 대화 8-A = IMAGE 1(16:9), 대화 8-B = IMAGE 2~7(3:2, 한 번에 3장씩 두 번).
+4. 저장 이름대로 저장해 보내 주면 assets/img에 넣고(1x·2x WebP) 다시 빌드한다. 그 전까지 페이지에는 "그림 준비 중" 자리가 보인다.
+
+---
+
+Please create the images below at the highest resolution available. Use the attached reference sprites for all characters, and match the pixel style of the attached cover_index and scene_claude images.
+
+COMMON STYLE (apply to every image):
+16-bit SNES-era RPG pixel art rendered at high resolution with clean, sharp, crisp pixel edges (no blur, no JPEG artifacts, no upscaling smear), limited palette, dithering allowed, no anti-aliased blur, no smooth anime shading, no 3D render. Bright daytime research lab: white walls and white floor tiles dominate the background, accents in soft teal, orange, navy, warm yellow and red. Characters must match the attached reference sprites exactly (same faces, hair, outfits), drawn as small chibi pixel sprites about 48–64 px tall in the scene:
+- Professor: spiky black hair with one white streak, teal rectangular glasses, white lab coat over black vest and tie.
+- Assistant Haru: long pink hair with a blue streak, two hair buns, lavender hoodie under a white lab coat. Today she is relaxed and curious (she is only listening).
+- Fruit-fly researcher: navy round helmet with big red compound eyes and blue tubes, black insect body in a white lab coat. TODAY HE IS THE PRESENTER and always holds a large brass magnifying glass; sometimes also a round rubber stamp.
+- Abacus robot: beige boxy CRT-monitor head with a green pixel smile and a small antenna, wooden abacus belly, gray arms, tank treads. Today it only cheers from the back (claps, waves the abacus).
+- Intern Sia: long straight black hair, black maid-style lab dress with white frilled apron and gray bow.
+- Intern Moa: long light-brown hair, white maid headband, mustard maid-style dress with white apron and red plaid bow.
+- X1: small shadow-black chibi with a long black ponytail and a big pink bow, white dot eyes, pink cheeks.
+- X2: small shadow-black chibi with a dark beret and round teal glasses.
+- X3: small shadow-black chibi in a cat-ear hood with two gold-tipped hoodie strings.
+TODAY X1, X2 and X3 are the "translators": they sit right next to Haru, Sia and Moa and whisper or point things out to them, each with a small pale-yellow speech bubble that contains only a simple icon (lightbulb, star, check mark), never text.
+The professor and the abacus robot appear only as cheerful background supporters (small flags, clapping) — never presenting.
+Do NOT draw any text, letters, numbers or symbols with writing. Boards, charts and signs are drawn as blank tiles, dots, bars or simple shapes only.
+Do NOT draw any company logo, brand mark, real product, or readable text.
+
+IMAGE 1 — save as cover_frontiers.png  (aspect ratio 16:9, ideally 3200x1800)  (3부 표지)
+The third morning in the white lab meeting room. The fruit-fly researcher stands at the front holding a big brass magnifying glass up to a wall map. The map shows three simple glowing paths (fronts) that converge on one bright vertical red line in the middle: a dotted path of small dots, a progress-bar path, and a path with two caliper jaws. In the front row, Haru, Sia and Moa sit listening; X1, X2 and X3 lean in beside them, whispering with small yellow icon bubbles (lightbulb, star, check). Moa looks puzzled with a small question-mark bubble (no letters). At the back, the professor waves a small teal flag and the abacus robot claps with its abacus raised. Keep the right third of the image calmer (plain white wall) as space for the title.
+
+IMAGE 2 — save as scene_p3_prologue.png  (aspect ratio 3:2, ideally 2400x1600)  (프롤로그)
+The fruit-fly researcher steps up onto a small white podium, magnifying glass in one hand and a round stamp in the other, looking proud and serious. Moa tilts her head, confused (spiral or question-mark bubble without letters). X1 quickly slides into the seat next to Moa and raises a finger, about to explain (lightbulb bubble). X2 and X3 sit next to Sia and Haru. Sia looks excited and curious. The professor and abacus robot stand at the back wall giving a thumbs-up and waving a flag.
+
+IMAGE 3 — save as scene_p3_count.png  (aspect ratio 3:2, ideally 2400x1600)  (1장: 몇 개나 확인했나)
+A tall glowing red vertical line rises from the lab floor up through the ceiling and out of frame, as if endless. Many small glowing blue dots sit exactly on the line, getting denser higher up. At the bottom, the fruit-fly researcher inspects the lowest dots through his magnifying glass. Beside the line stands a small glass elevator with X1 inside, riding upward and pointing at the dots. X2 holds up a blank sign with a tall stack of dots drawn on it (no numbers). Haru looks up toward the endless top with an amazed face. The abacus robot cheers in the background, rattling its abacus.
+
+IMAGE 4 — save as scene_p3_bar.png  (aspect ratio 3:2, ideally 2400x1600)  (2장: 줄 위 비율)
+A long horizontal progress bar hangs on the white wall, from left to right. The left third is filled in calm blue with several thin white tick marks crowded together; then the fill suddenly jumps further to about two thirds, with the new part glowing navy-to-red, small pixel sparkles at the edge. The rest of the bar to the right is empty with light diagonal stripes. X1 points at the big jump; Sia and Moa look up with open mouths; X3 jumps with joy. The fruit-fly researcher stands calmly with his magnifying glass, one hand raised as if saying "not 100% yet". The professor waves a flag at the back.
+
+IMAGE 5 — save as scene_p3_caliper.png  (aspect ratio 3:2, ideally 2400x1600)  (3장: 집게)
+A giant brass caliper (measuring tool) lies horizontally across a white workbench. Its blue left jaw has moved all the way to touch a bright red center mark; the red right jaw is close but still a small gap away from the mark. Small pixel heat waves rise gently from the bench (a "warming" feeling, no fire). The fruit-fly researcher holds a round rubber stamp in the air above the gap, waiting. X2 measures the small gap with a tiny ruler shape (no numbers); X3 cheers. Haru, Sia and Moa lean forward holding their breath. The abacus robot and professor watch from behind, hands ready to clap.
+
+IMAGE 6 — save as scene_p3_nucleus.png  (aspect ratio 3:2, ideally 2400x1600)  (4장: 소수와 원자핵)
+On the left side of a big white board, a vertical red line with blue dots spaced in a gentle, evenly-spread rhythm, like a barcode. On the right side, a large stylized atom nucleus (cluster of round pixel balls) with a set of horizontal energy steps (short lines) beside it, spaced in the same gentle rhythm. X1 stretches its arms to connect the two patterns with a dotted line. Haru holds a small violin-like generic musical instrument and looks curious, as if wondering whether an instrument makes the pattern. The fruit-fly researcher examines the energy steps with his magnifying glass. Sia and Moa watch, Sia nodding. The abacus robot quietly counts the dots in the back.
+
+IMAGE 7 — save as scene_p3_board.png  (aspect ratio 3:2, ideally 2400x1600)  (에필로그: 세 전선 현황판)
+Four white status boards stand side by side on easels. The fruit-fly researcher, smiling for the first time, presses his round rubber stamp onto the first board (a green stamp mark, no letters); the other three boards have yellow circular stamp marks. X1, X2 and X3 each stand in front of a board, presenting it to Haru, Sia and Moa. Moa claps happily; Sia smiles thoughtfully. In the back, the professor and the abacus robot clap enthusiastically, the robot holding its abacus over its head. Warm, happy daytime mood.
